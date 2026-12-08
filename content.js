@@ -17,7 +17,7 @@ window.CONTENT = {
     youtube: "Advertoast",
     whatsapp: "",                      // optional, e.g. "9198XXXXXXXX" (leave "" to hide)
     bookingUrl: "",                    // optional free Calendly / Cal.com link (leave "" to hide)
-    replyTime: "Replies within 3 hours, Monday to Saturday."
+    replyTime: "Replies within 12 hours, Monday to Saturday."
   },
 
   /* ---------- top banner offers (only active + not expired ones show) ---------- */
@@ -56,7 +56,9 @@ window.CONTENT = {
     { type: "video", src: "media/intro-9x16.mp4", title: "Advertoast intro", tag: "Studio", format: "9x16" },
     { type: "video", src: "media/logo-9x16.mp4",  title: "Logo animation", tag: "Studio", format: "9x16" },
     { type: "link",  url: "https://www.instagram.com/reel/DXepCwhj7WA/", image: "", title: "Kensio Solar · promo Reel", tag: "Client", format: "9x16" },
-    { type: "link",  url: "https://www.instagram.com/reel/DQKBfIekv3Q/", image: "", title: "Baleno Delta · car Reel", tag: "Client", format: "9x16" }
+    { type: "link",  url: "https://www.instagram.com/reel/DQKBfIekv3Q/", image: "", title: "Baleno Delta · car Reel", tag: "Client", format: "9x16" },
+    { type: "youtube", id: "d7J0i4WLZd0", title: "Kenneth Sparks · client video", tag: "Client", format: "16x9" },
+    { type: "youtube", id: "vXBm6Auk_hw", title: "Araashi Gaming · paid project", tag: "Client", format: "16x9" }
   ],
 
   /* ---------- pricing ---------- */

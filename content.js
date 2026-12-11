@@ -30,8 +30,8 @@ window.CONTENT = {
   /* ---------- hero ---------- */
   hero: {
     eyebrow: "Freshly Baked Marketing",
-    title: "Videos that make people <em>stop</em> scrolling.",
-    text: "Promo videos, Reels, motion graphics and app launch videos for small businesses and startups in the US, UK and Europe. Send the brief tonight, wake up to the first draft.",
+    title: "Videos, apps & WhatsApp agents that <em>bring customers</em> in.",
+    text: "We make promo videos, Reels, Android apps, websites and WhatsApp booking agents for small businesses and startups in the US, UK and Europe. Tell us your idea tonight, and see a free sample by morning.",
     button: "Get a free sample",
     video: "media/intro-9x16.mp4"       // the phone in the hero plays this
   },
@@ -39,12 +39,31 @@ window.CONTENT = {
   /* ---------- who it's for (scrolling strip) ---------- */
   niches: ["Cafés", "Restaurants", "Med spas", "Dental clinics", "Gyms & studios", "Salons", "Real estate", "Shopify brands", "Apps & SaaS", "Startups"],
 
+  /* ---------- apps, websites & agents (shown in their own section) ---------- */
+  build: {
+    eyebrow: "Beyond video",
+    title: "Apps, websites & <em>WhatsApp agents.</em>",
+    lead: "We build the tools your customers use, not just the videos that bring them in. Every project starts with a free demo so you can see it first.",
+    items: [
+      { icon: "📲", title: "Android apps", text: "Booking apps, client apps and business tools, built to publish on Google Play. Includes screenshots and a launch video." },
+      { icon: "🌐", title: "Websites", text: "Fast, mobile-first websites on your own domain, with contact forms, galleries and online booking where you need it." },
+      { icon: "💬", title: "WhatsApp agents", text: "An assistant that answers your customers, takes bookings, sends reminders and hands over to you when needed." },
+      { icon: "🗓️", title: "Booking systems", text: "Online booking for salons, clinics and studios, connected to your calendar and your WhatsApp." },
+      { icon: "🤖", title: "AI chatbots", text: "A chatbot on your website or Instagram that answers common questions around the clock." },
+      { icon: "🚀", title: "Launch videos", text: "A promo video for every app or product you build, so the launch gets noticed." }
+    ],
+    button: "Get a free demo"
+  },
+
   /* ---------- services ---------- */
   services: [
     { icon: "📱", title: "Reels, TikToks & Shorts", text: "Your photos and clips turned into scroll-stopping vertical videos with motion text, music and your branding." },
     { icon: "🎬", title: "Promo videos", text: "30–60s ads with a script, voiceover, captions and motion graphics, for offers, launches and seasons." },
     { icon: "✨", title: "App & product launch videos", text: "Clean UI-animation promos for apps, SaaS and products. The kind you see on Product Hunt and X." },
-    { icon: "🍞", title: "Logo animations", text: "A 5-second animated logo sting for your Reels, YouTube intro and website." }
+    { icon: "🍞", title: "Logo animations", text: "A 5-second animated logo sting for your Reels, YouTube intro and website." },
+    { icon: "📲", title: "Android apps", text: "Business apps, booking apps and client apps, built to publish on Google Play. You get screenshots and a launch video too." },
+    { icon: "🌐", title: "Websites", text: "Fast, mobile-first websites with your own domain, contact forms and online booking where you need it." },
+    { icon: "💬", title: "WhatsApp agents", text: "A WhatsApp assistant that answers your customers 24/7, takes bookings and sends reminders." }
   ],
 
   /* ---------- work / portfolio ----------

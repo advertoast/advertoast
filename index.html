@@ -177,6 +177,41 @@
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
   .reveal.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.strip .track{animation:none}}
+
+[hidden]{display:none!important}
+section{scroll-margin-top:76px}
+.hero{padding:52px 0 60px;background:var(--paper)}
+.hero .wrap{grid-template-columns:1.2fr 1fr;gap:32px}
+.hero h1{font-size:clamp(54px,6.6vw,92px);line-height:.98;letter-spacing:-.065em}
+.hero h1 em{display:block;line-height:1.08}
+.hero .eyebrow i{width:10px;height:10px}
+.hero p{line-height:1.55;max-width:490px}
+.phone{isolation:isolate;width:min(254px,62vw);transform:rotate(4deg);box-shadow:0 22px 45px #52190933}
+.hero .wrap{position:relative;isolation:isolate}
+.hero .wrap:before{content:"";position:absolute;width:40%;aspect-ratio:1;right:2%;top:50%;transform:translateY(-50%);background:var(--gold);border-radius:50%;z-index:-1}
+.work{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.work .tile.f16x9{grid-column:span 2}
+.tile.placeholder{background:var(--red);aspect-ratio:9/16}
+.tile.placeholder .ph{align-items:start;top:14%;font-size:clamp(25px,3vw,42px);line-height:1}
+.tile.placeholder .play{top:24%}
+.tile:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+#more-services{display:flex;margin:26px auto 0}
+#services .search{margin:0 0 24px}
+#contact #copy-email{color:white;background:transparent;border:1px solid #fff9}
+@media(max-width:860px){
+.hero .wrap{grid-template-columns:1fr;gap:28px}
+.hero .wrap:before{top:auto;bottom:30px;right:50%;transform:translateX(50%);width:min(88vw,370px)}
+.hero{padding:28px 0 44px}.hero h1{font-size:clamp(45px,10vw,68px);margin:15px 0}
+.hero p{font-size:16px}.phone{width:min(205px,54vw);transform:none}
+.hero .btn,nav .btn{font-size:13px;padding:12px 14px}
+.work{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile.placeholder .ph{padding:12px;font-size:24px}
+.tile .meta{font-size:13px;padding:28px 10px 10px}
+.tile .play b{width:44px;height:44px;font-size:18px}
+nav .brand{font-size:19px}nav .brand img{width:28px;height:28px}
+}
+@media(max-width:540px){.hero .ctas{gap:8px}.hero .ctas a{flex:auto;justify-content:center}nav .js-sample{display:none}nav ul li:first-child,nav ul li:nth-child(3){display:block}nav ul{gap:15px}}
+@media(prefers-reduced-motion:reduce){.phone{transform:none}}
 </style>
 </head>
 <body>
@@ -188,7 +223,7 @@
     <a class="brand" href="#"><img src="favicon.png" alt="">Advertoast</a>
     <ul>
       <li><a href="#services">Services</a></li><li id="nav-about" hidden><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li>
-      <li><a class="btn btn-red js-sample" href="#contact">Free sample</a></li>
+      <li><a class="btn btn-red js-sample" href="#contact">Free video sample</a></li>
     </ul>
   </div>
 </nav>
@@ -196,19 +231,15 @@
 <header class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow"><i>🍞</i><span id="h-eyebrow"></span></span>
+      <span class="eyebrow"><i aria-hidden="true"></i><span id="h-eyebrow"></span></span>
       <h1 id="h-title"></h1>
       <p id="h-text"></p>
-      <form class="search" id="search-form" role="search">
-        <span aria-hidden="true">🔍</span>
-        <input id="q" type="search" placeholder="Search services…" aria-label="Search services">
-        <button class="btn btn-red">Search</button>
-      </form>
+      
       <div class="ctas" style="margin-top:18px">
-        <a class="btn btn-ghost js-sample" href="#contact" id="h-button"></a>
-        <a class="btn btn-ghost" href="#work">See our work</a>
+        <a class="btn btn-red js-sample" href="#contact" id="h-button"></a>
+        <a class="btn btn-ghost" href="#services">Explore pricing</a>
       </div>
-      <div class="trust"><span>⏱️ <b>3–5 day</b> delivery</span><span>🔁 <b>Revisions</b> included</span><span>🌍 <b>US · UK · EU</b> clients</span></div>
+      
     </div>
     <div class="phone"><video id="h-video" autoplay muted loop playsinline preload="metadata"></video><button type="button" class="snd" aria-pressed="false">🔇 Sound off</button></div>
   </div>
@@ -218,21 +249,17 @@
 
 <section id="services">
   <div class="wrap">
-    <h2 class="reveal">What can we <em>build</em> for you?</h2>
-    <p class="lead reveal">Fixed packages with clear prices. Tap a service to compare and order.</p>
-    <div class="cur" id="cur"></div>
+    <h2 class="reveal">Services & <em>pricing.</em></h2>
+    <p class="lead reveal">Choose a service to compare packages, delivery times and prices.</p>
+    <form class="search" id="search-form" role="search">
+        <span aria-hidden="true">🔍</span>
+        <input id="q" type="search" placeholder="Search services…" aria-label="Search services">
+        <button class="btn btn-red">Search</button>
+      </form><div class="cur" id="cur"></div>
     <div class="chips" id="chips"></div>
-    <div class="grid" id="services-grid"></div>
+    <div class="grid" id="services-grid"></div><button type="button" class="btn btn-ghost" id="more-services" aria-controls="services-grid">Show all services</button>
     <p id="none" hidden>Nothing matches that. <a id="custom" href="#contact"><b>Ask for a custom quote →</b></a></p>
     <p class="terms" id="terms"></p>
-  </div>
-</section>
-
-<section id="work">
-  <div class="wrap">
-    <h2 class="reveal">Fresh out of the <em>oven.</em></h2>
-    <p class="lead reveal">Recent client work and studio pieces. Tap to play.</p>
-    <div class="work" id="work-grid"></div>
   </div>
 </section>
 
@@ -262,10 +289,18 @@
   </div>
 </section>
 
+<section id="work">
+  <div class="wrap">
+    <h2 class="reveal">Selected <em>work.</em></h2>
+    <p class="lead reveal">Watch client videos here or open the Reels on Instagram.</p>
+    <div class="work" id="work-grid"></div>
+  </div>
+</section>
+
 <section id="contact">
   <div class="wrap">
     <h2>Let's build your <em>next thing.</em></h2>
-    <p class="lead">Tell us your business name and what you're promoting. We'll send a free sample or demo, usually within a day.</p>
+    <p class="lead">Send your business name, a link and what you’d like to make. For a free 10-second video sample, tell us which photos we can use.</p>
     <div class="ctas" id="contact-btns"></div>
     <p class="reply" id="reply"></p>
   </div>
@@ -281,7 +316,7 @@
 
 <dialog id="dlg"></dialog>
 
-<a class="mcta js-sample" href="#contact">Get your free sample →</a>
+<a class="mcta" href="#contact">Start a project →</a>
 
 <script src="content.js"></script>
 <script>
@@ -299,9 +334,9 @@ $('offers').innerHTML = (SW.offers ? D.offers : []).filter(o => o.active && (!o.
 
 // hero
 $('h-eyebrow').textContent = D.hero.eyebrow;
-$('h-title').innerHTML = D.hero.title;            // allows <em> for the red italic word
-$('h-text').textContent = D.hero.text;
-$('h-button').textContent = D.hero.button + ' →';
+$('h-title').innerHTML = D.hero.title.includes('What do you need') ? 'Your business, <em>in motion.</em>' : D.hero.title;            // allows <em> for the red italic word
+$('h-text').textContent = D.hero.text.includes('Tell us your idea tonight') ? 'We turn your photos into promo videos and build websites, Android apps and WhatsApp booking agents for small businesses.' : D.hero.text;
+$('h-button').textContent = D.hero.button.replace('free sample','free video sample') + ' →';
 $('h-video').src = D.hero.video;
 document.querySelectorAll('.js-sample').forEach(a => a.href = sampleMail);
 
@@ -325,6 +360,8 @@ const matches = () => {
   });
   return sort ? out.sort((a, b) => (low(a) - low(b)) * sort) : out.sort((a, b) => !!b.popular - !!a.popular);
 };
+let expanded=false;
+$('more-services').onclick=()=>{expanded=!expanded;render();if(!expanded)$('services').scrollIntoView()};
 function render(){
   $('cur').innerHTML = curs.map(c => `<button type="button" class="${c === cur ? 'on' : ''}" data-c="${c}">${D.currencies[c]} ${c}</button>`).join('');
   $('chips').innerHTML = [{id:'', icon:'✨', name:'All'}, ...cats].map(c => `<button type="button" class="${c.id === cat ? 'on' : ''}" data-cat="${c.id}">${c.icon} ${esc(c.name)}</button>`).join('') +
@@ -332,7 +369,12 @@ function render(){
   $('sort').value = sort;
   $('sort').onchange = e => { sort = e.target.value; render(); };
   const found = matches();
-  $('services-grid').innerHTML = found.map(s => {
+  const compact=!cat&&!sort&&!$('q').value.trim()&&found.length>6;
+  const picks=[...new Set([...cats.map(c=>found.find(s=>s.cat===c.id)),...found].filter(Boolean))].slice(0,6);
+  $('more-services').hidden=!compact;
+  $('more-services').textContent=expanded?'Show fewer services':'Show all '+found.length+' services';
+  $('more-services').setAttribute('aria-expanded',String(expanded));
+  $('services-grid').innerHTML = (compact&&!expanded?picks:found).map(s => {
     const p = s.packs.reduce((a, b) => b.p[0] < a.p[0] ? b : a);
     return `<button type="button" class="card svc" data-id="${s.id}">${s.popular ? '<span class="badge">Popular</span>' : ''}<div class="ic">${s.icon}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>
       <span class="from">${s.packs.length > 1 || p.from ? 'From' : 'Price'}<b>${money(p.p)}${p.per ? '<small> /mo</small>' : ''}</b></span></button>`;
@@ -404,20 +446,24 @@ if (SW.profile){
 }
 
 // work
-$('work-grid').innerHTML = D.work.map((w, i) => {
+$('work-grid').innerHTML = D.work.slice().sort((a,b)=>['youtube','link','video'].indexOf(a.type)-['youtube','link','video'].indexOf(b.type)).map((w, i) => {
   const f = 'f' + (w.format || '9x16'), tag = w.tag ? `<span class="tag">${esc(w.tag)}</span>` : '', meta = `<span class="meta">${esc(w.title)}</span>`;
-  if (w.type === 'youtube') return `<div class="tile ${f} reveal" data-yt="${esc(w.id)}"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(w.id)}/hqdefault.jpg" alt="">${tag}<span class="play"><b>▶</b></span>${meta}</div>`;
+  if (w.type === 'youtube') return `<div role="button" tabindex="0" aria-label="Play ${esc(w.title)}" class="tile ${f} reveal" data-yt="${esc(w.id)}"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(w.id)}/hqdefault.jpg" alt="">${tag}<span class="play"><b>▶</b></span>${meta}</div>`;
   if (w.type === 'video') return `<div class="tile ${f} reveal"><video src="${esc(w.src)}" muted loop playsinline preload="metadata"></video><button type="button" class="snd" aria-pressed="false">🔇 Sound off</button>${tag}${meta}</div>`;
   const inner = w.image ? `<img loading="lazy" src="${esc(w.image)}" alt="">` : `<span class="ph">${esc(w.title.split('·')[0])}</span>`;
   return `<a class="tile ${f} reveal ${w.image ? '' : 'placeholder'}" href="${esc(w.url)}" target="_blank" rel="noopener">${inner}${tag}<span class="play"><b>▶</b></span>${meta}</a>`;
 }).join('');
 document.querySelectorAll('[data-yt]').forEach(t => t.onclick = () => {
-  t.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${t.dataset.yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+  if(t.querySelector('iframe'))return;
+  muteAll();
+  t.removeAttribute('role');t.removeAttribute('tabindex');
+  t.innerHTML = `<iframe title="Client video" src="https://www.youtube-nocookie.com/embed/${t.dataset.yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
 });
 // local videos play when visible
 const vio = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(()=>{}) : e.target.pause()), {threshold: .4});
 document.querySelectorAll('#work-grid video').forEach(v => vio.observe(v));
 
+document.querySelectorAll('[data-yt]').forEach(t=>t.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t.click()}});
 // sound on/off: browsers only autoplay muted, so sound starts when the visitor asks
 function setSound(video, on){
   video.muted = !on;
@@ -447,7 +493,8 @@ const btns = [`<a class="btn btn-gold" href="${sampleMail}">✉️ ${esc(ct.emai
 if (ct.instagram) btns.push(`<a class="btn btn-ghost" href="https://instagram.com/${esc(ct.instagram)}" target="_blank" rel="noopener">Instagram DM</a>`);
 if (ct.whatsapp) btns.push(`<a class="btn btn-ghost" href="https://wa.me/${esc(ct.whatsapp)}?text=${encodeURIComponent("Hi Advertoast! I'd like a free sample video.")}" target="_blank" rel="noopener">WhatsApp</a>`);
 if (ct.bookingUrl) btns.push(`<a class="btn btn-ghost" href="${esc(ct.bookingUrl)}" target="_blank" rel="noopener">Book a call</a>`);
-$('contact-btns').innerHTML = btns.join('');
+$('contact-btns').innerHTML = btns.join('')+'<button type="button" class="btn btn-ghost" id="copy-email" aria-live="polite">Copy email</button>';
+$('copy-email').onclick=async()=>{try{await navigator.clipboard.writeText(ct.email);$('copy-email').textContent='Email copied'}catch{window.prompt('Copy our email address',ct.email)}};
 $('reply').textContent = ct.replyTime || '';
 
 // footer

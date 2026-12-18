@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Advertoast · Promo Videos, Reels & App Launch Videos</title>
-<meta name="description" content="Advertoast makes promo videos, Reels, TikToks, motion graphics and app launch videos for small businesses and startups in the US, UK and Europe. Free 10-second sample.">
+<title>Advertoast · Videos, Websites, Apps & WhatsApp Agents</title>
+<meta name="description" content="Advertoast builds promo videos, websites, Android apps and WhatsApp agents for small businesses in the US, UK and Europe. Fixed packages, free sample.">
 <meta property="og:title" content="Advertoast · Freshly Baked Marketing">
-<meta property="og:description" content="Promo videos, Reels & app launch videos for small businesses and startups. Free 10-second sample.">
+<meta property="og:description" content="Videos, websites, Android apps and WhatsApp agents. Fixed packages. Free sample.">
 <meta property="og:image" content="og.jpg">
 <meta name="theme-color" content="#C00000">
 <link rel="icon" href="favicon.png">
@@ -61,8 +61,8 @@
   .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
   .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--muted)}
   .trust b{color:var(--ink)}
-  .phone{justify-self:center;width:min(300px,80vw);aspect-ratio:9/19.5;border-radius:44px;background:#111;padding:10px;box-shadow:0 40px 80px #14141433,0 0 0 1px #0002;transform:rotate(3deg)}
-  .phone video{width:100%;height:100%;object-fit:cover;border-radius:35px;display:block;background:var(--paper)}
+  .phone{justify-self:center;width:min(300px,80vw);border-radius:44px;background:#111;padding:10px;box-shadow:0 40px 80px #14141433,0 0 0 1px #0002;transform:rotate(3deg)}
+  .phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:35px;display:block;background:var(--paper)}
   @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.phone{transform:none;margin-top:10px}}
 
   /* niches marquee */
@@ -138,6 +138,37 @@
   footer details{background:none;border:0;padding:0;margin:14px 0 0;width:100%}
   footer summary{font-size:13px;font-weight:500;color:#aaa}footer summary::after{content:""}
   footer details p{color:#999;font-size:13px;max-width:700px}
+  [hidden]{display:none!important}
+  .search{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 6px 6px 20px;margin-top:28px;max-width:560px;box-shadow:0 14px 30px #14141414}
+  .search input{flex:1;min-width:0;border:0;outline:0;font:500 16px Inter;background:transparent;padding:10px 0}
+  .search:focus-within{border-color:var(--red)}
+  .search button{padding:11px 22px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px;align-items:center}
+  .chips button,.chips select{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:600 14px Inter;cursor:pointer;color:var(--ink)}
+  .chips button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chips select{margin-left:auto}
+  .svc{display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .15s,box-shadow .15s}
+  .svc:hover{transform:translateY(-4px);box-shadow:0 18px 36px #14141417}
+  .svc p{flex:1}
+  .svc .from{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;align-items:baseline}
+  .svc .from b{font-size:22px;color:var(--ink)}
+  .badge{float:right;background:#f6c65b55;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+  dialog{width:min(620px,94vw);max-height:90vh;border:0;border-radius:24px;padding:28px;background:var(--paper);color:var(--ink)}
+  dialog::backdrop{background:#000a}
+  dialog h3{font-size:28px;margin:4px 0 8px;padding-right:40px}
+  dialog .x{position:absolute;top:16px;right:16px;border:0;background:#fff;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer}
+  dialog video{width:auto;max-width:100%;height:260px;border-radius:16px;display:block;margin:14px auto}
+  .tabs{display:flex;border-bottom:1px solid var(--line);margin:18px 0 14px}
+  .tabs button{flex:1;border:0;background:none;padding:12px;font:600 15px Inter;cursor:pointer;color:var(--muted);border-bottom:3px solid transparent}
+  .tabs button.on{color:var(--ink);border-color:var(--red)}
+  .demo{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:12px 16px;font-size:14px;margin-top:16px}
+  form label{display:block;font-size:14px;font-weight:600;margin-top:12px}
+  form input,form textarea{width:100%;margin-top:4px;border:1px solid var(--line);border-radius:12px;padding:12px;font:400 16px Inter;background:#fff}
+  .about{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+  .avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;background:var(--red);color:#fff;display:grid;place-items:center;font-size:46px;font-weight:800}
+  .phone{position:relative}
+  .snd{position:absolute;top:22px;right:22px;z-index:2;border:0;border-radius:999px;background:#000b;color:#fff;font:600 13px Inter;padding:8px 14px;cursor:pointer}
+  .tile .snd{top:10px;right:10px}
   .mcta{display:none}
   @media(max-width:820px){
     .mcta{display:block;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;text-align:center;background:var(--red);color:#fff;font-weight:700;padding:16px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px #c0000055}
@@ -156,7 +187,7 @@
   <div class="wrap">
     <a class="brand" href="#"><img src="favicon.png" alt="">Advertoast</a>
     <ul>
-      <li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li>
+      <li><a href="#services">Services</a></li><li id="nav-about" hidden><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li>
       <li><a class="btn btn-red js-sample" href="#contact">Free sample</a></li>
     </ul>
   </div>
@@ -168,13 +199,18 @@
       <span class="eyebrow"><i>🍞</i><span id="h-eyebrow"></span></span>
       <h1 id="h-title"></h1>
       <p id="h-text"></p>
-      <div class="ctas">
-        <a class="btn btn-red js-sample" href="#contact" id="h-button"></a>
+      <form class="search" id="search-form" role="search">
+        <span aria-hidden="true">🔍</span>
+        <input id="q" type="search" placeholder="Search services…" aria-label="Search services">
+        <button class="btn btn-red">Search</button>
+      </form>
+      <div class="ctas" style="margin-top:18px">
+        <a class="btn btn-ghost js-sample" href="#contact" id="h-button"></a>
         <a class="btn btn-ghost" href="#work">See our work</a>
       </div>
-      <div class="trust"><span>⏱️ <b>3–5 day</b> delivery</span><span>🔁 <b>2 revisions</b> included</span><span>🌍 <b>US · UK · EU</b> clients</span></div>
+      <div class="trust"><span>⏱️ <b>3–5 day</b> delivery</span><span>🔁 <b>Revisions</b> included</span><span>🌍 <b>US · UK · EU</b> clients</span></div>
     </div>
-    <div class="phone"><video id="h-video" autoplay muted loop playsinline preload="metadata"></video></div>
+    <div class="phone"><video id="h-video" autoplay muted loop playsinline preload="metadata"></video><button type="button" class="snd" aria-pressed="false">🔇 Sound off</button></div>
   </div>
 </header>
 
@@ -182,19 +218,13 @@
 
 <section id="services">
   <div class="wrap">
-    <h2 class="reveal">What we <em>bake.</em></h2>
-    <p class="lead reveal">Short videos that look premium on every feed, without an agency budget.</p>
+    <h2 class="reveal">What can we <em>build</em> for you?</h2>
+    <p class="lead reveal">Fixed packages with clear prices. Tap a service to compare and order.</p>
+    <div class="cur" id="cur"></div>
+    <div class="chips" id="chips"></div>
     <div class="grid" id="services-grid"></div>
-  </div>
-</section>
-
-<section id="build" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow reveal" id="b-eyebrow"></span>
-    <h2 class="reveal" id="b-title"></h2>
-    <p class="lead reveal" id="b-lead"></p>
-    <div class="grid" id="b-grid"></div>
-    <div class="ctas" style="margin-top:34px"><a class="btn btn-red js-sample" href="#contact" id="b-button"></a></div>
+    <p id="none" hidden>Nothing matches that. <a id="custom" href="#contact"><b>Ask for a custom quote →</b></a></p>
+    <p class="terms" id="terms"></p>
   </div>
 </section>
 
@@ -206,18 +236,7 @@
   </div>
 </section>
 
-<section id="pricing">
-  <div class="wrap">
-    <h2 class="reveal">Simple, <em>honest</em> pricing.</h2>
-    <p class="lead reveal">Fixed prices, no surprises. Every project gets a written quote before we start.</p>
-    <div class="cur" id="cur"></div>
-    <div class="grid" id="price-grid"></div>
-    <p class="terms" id="addons"></p>
-    <p class="terms" id="terms"></p>
-  </div>
-</section>
-
-<section id="how" style="padding-top:0">
+<section id="how">
   <div class="wrap">
     <h2 class="reveal">How it <em>works.</em></h2>
     <p class="lead reveal">No calls needed. Everything happens over email or chat.</p>
@@ -232,6 +251,10 @@
   </div>
 </section>
 
+<section id="about" style="padding-top:0" hidden>
+  <div class="wrap about" id="about-box"></div>
+</section>
+
 <section id="faq" style="padding-top:0">
   <div class="wrap" style="max-width:820px">
     <h2 class="reveal">Questions?</h2>
@@ -241,8 +264,8 @@
 
 <section id="contact">
   <div class="wrap">
-    <h2>Let's make your <em>next video.</em></h2>
-    <p class="lead">Tell us your business name and what you're promoting. We'll send a free 10-second sample, usually within a day.</p>
+    <h2>Let's build your <em>next thing.</em></h2>
+    <p class="lead">Tell us your business name and what you're promoting. We'll send a free sample or demo, usually within a day.</p>
     <div class="ctas" id="contact-btns"></div>
     <p class="reply" id="reply"></p>
   </div>
@@ -251,11 +274,12 @@
 <footer>
   <div class="wrap">
     <div><strong style="color:#fff">Advertoast</strong> · <span id="f-loc"></span></div>
-    <div id="f-links"></div>
-    <details><summary>Privacy</summary><p id="f-privacy"></p></details>
+    <div id="f-links"></div><div><a href="legal.html#terms">Terms</a><a href="legal.html#refunds">Refunds</a><a href="legal.html#privacy">Privacy</a></div>
     <div style="width:100%;font-size:13px">© <span id="yr"></span> Advertoast. All rights reserved.</div>
   </div>
 </footer>
+
+<dialog id="dlg"></dialog>
 
 <a class="mcta js-sample" href="#contact">Get your free sample →</a>
 
@@ -266,10 +290,11 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 const today = new Date().toISOString().slice(0,10);
 const ct = D.contact;
 const mail = (subject, body = '') => `mailto:${ct.email}?subject=${encodeURIComponent(subject)}${body ? '&body=' + encodeURIComponent(body) : ''}`;
-const sampleMail = mail('Free sample video', "Hi Advertoast,\n\nBusiness name:\nWebsite or Instagram:\nWhat I'd like to promote:\n\nThanks!");
+const sampleMail = mail('Free sample', "Hi Advertoast,\n\nBusiness name:\nWebsite or Instagram:\nWhat I'd like to promote:\n\nThanks!");
 
 // offers
-$('offers').innerHTML = (D.offers || []).filter(o => o.active && (!o.ends || o.ends >= today))
+const SW = D.switches;
+$('offers').innerHTML = (SW.offers ? D.offers : []).filter(o => o.active && (!o.ends || o.ends >= today))
   .map(o => `<div class="offer">${esc(o.text)}<a href="${sampleMail}">${esc(o.button || 'Get it')} →</a></div>`).join('');
 
 // hero
@@ -283,21 +308,106 @@ document.querySelectorAll('.js-sample').forEach(a => a.href = sampleMail);
 // niches (doubled for a seamless loop)
 $('niches').innerHTML = [...D.niches, ...D.niches].map(n => `<span>${esc(n)}</span>`).join('');
 
-// services
-$('services-grid').innerHTML = D.services.map(s => `<div class="card reveal"><div class="ic">${s.icon}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`).join('');
+// store
+const cats = D.categories.filter(c => c.on);
+const list = D.services.filter(s => !s.hidden && cats.some(c => c.id === s.cat));
+const curs = Object.keys(D.currencies);
+const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+let cur = tz === 'Europe/London' && curs.includes('GBP') ? 'GBP' : tz.startsWith('Europe/') && curs.includes('EUR') ? 'EUR' : curs[0];
+let cat = '', sort = '';
+const money = a => D.currencies[cur] + a[curs.indexOf(cur)].toLocaleString('en');
+const low = s => Math.min(...s.packs.map(p => p.p[0]));
+const matches = () => {
+  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const out = list.filter(s => {
+    const hay = [s.title, s.text, s.tags, cats.find(c => c.id === s.cat).name, ...s.packs.flatMap(p => p.f)].join(' ').toLowerCase();
+    return (!cat || s.cat === cat) && words.every(w => hay.includes(w));
+  });
+  return sort ? out.sort((a, b) => (low(a) - low(b)) * sort) : out.sort((a, b) => !!b.popular - !!a.popular);
+};
+function render(){
+  $('cur').innerHTML = curs.map(c => `<button type="button" class="${c === cur ? 'on' : ''}" data-c="${c}">${D.currencies[c]} ${c}</button>`).join('');
+  $('chips').innerHTML = [{id:'', icon:'✨', name:'All'}, ...cats].map(c => `<button type="button" class="${c.id === cat ? 'on' : ''}" data-cat="${c.id}">${c.icon} ${esc(c.name)}</button>`).join('') +
+    `<select id="sort" aria-label="Sort services"><option value="">Popular first</option><option value="1">Price: low to high</option><option value="-1">Price: high to low</option></select>`;
+  $('sort').value = sort;
+  $('sort').onchange = e => { sort = e.target.value; render(); };
+  const found = matches();
+  $('services-grid').innerHTML = found.map(s => {
+    const p = s.packs.reduce((a, b) => b.p[0] < a.p[0] ? b : a);
+    return `<button type="button" class="card svc" data-id="${s.id}">${s.popular ? '<span class="badge">Popular</span>' : ''}<div class="ic">${s.icon}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>
+      <span class="from">${s.packs.length > 1 || p.from ? 'From' : 'Price'}<b>${money(p.p)}${p.per ? '<small> /mo</small>' : ''}</b></span></button>`;
+  }).join('');
+  $('none').hidden = !!found.length;
+  $('custom').href = mail('Custom quote', 'I am looking for: ' + $('q').value);
+}
+$('cur').onclick = e => { const b = e.target.closest('[data-c]'); if (b){ cur = b.dataset.c; render(); } };
+$('chips').onclick = e => { const b = e.target.closest('[data-cat]'); if (b){ cat = b.dataset.cat; render(); } };
+$('services-grid').onclick = e => { const b = e.target.closest('[data-id]'); if (b) location.hash = 's=' + b.dataset.id; };
+$('q').oninput = render;
+$('search-form').onsubmit = e => { e.preventDefault(); cat = ''; render(); $('services').scrollIntoView(); };
+$('terms').textContent = D.terms || '';
+render();
 
-// apps, websites & agents
-$('b-eyebrow').textContent = D.build.eyebrow;
-$('b-title').innerHTML = D.build.title;
-$('b-lead').textContent = D.build.lead;
-$('b-button').textContent = D.build.button + ' →';
-$('b-grid').innerHTML = D.build.items.map(s => `<div class="card reveal"><div class="ic">${s.icon}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`).join('');
+// service window: #s=<id> is a shareable link
+const dlg = $('dlg');
+const X = '<button type="button" class="x" aria-label="Close">✕</button>';
+function openService(s, i){
+  const p = s.packs[i];
+  const price = money(p.p) + (p.m ? ` + ${money(p.m)}/mo` : p.per ? ' ' + p.per : '');
+  const pay = SW.accepting && SW.payments && /^https:\/\//.test(p.pay || '');
+  dlg.innerHTML = X + `<h3>${s.icon} ${esc(s.title)}</h3><p>${esc(s.text)}</p>
+    ${s.video ? `<video src="${esc(s.video)}" muted loop autoplay playsinline controls></video>` : ''}
+    ${s.packs.length > 1 ? `<div class="tabs">${s.packs.map((t, n) => `<button type="button" class="${n === i ? 'on' : ''}" data-tab="${n}">${esc(t.name)}</button>`).join('')}</div>` : ''}
+    <div class="price-card"><div class="price">${p.from ? '<small>from </small>' : ''}${price}</div><div class="per">${p.d ? '⏱️ ' + esc(p.d) : 'Timeline agreed in your quote'}</div>
+      <ul>${p.f.map(f => `<li>${esc(f)}</li>`).join('')}</ul></div>
+    <div class="ctas">${pay ? `<a class="btn btn-red" href="${esc(p.pay)}" target="_blank" rel="noopener">Pay now</a>` : ''}
+      <button type="button" class="btn ${pay ? 'btn-ghost' : 'btn-red'}" data-order>${SW.accepting ? 'Request order' : 'Join the waitlist'}</button></div>
+    <div class="demo">🎁 Not sure yet? Ask for a free sample or demo before you pay.</div>`;
+  dlg.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => openService(s, +b.dataset.tab));
+  dlg.querySelector('[data-order]').onclick = () => orderForm(s, p, price);
+  if (!dlg.open){ muteAll(); dlg.showModal(); }
+}
+function orderForm(s, p, price){
+  const what = `${s.title} · ${p.name} · ${price}`;
+  dlg.innerHTML = X + `<h3>${SW.accepting ? 'Request your order' : 'Join the waitlist'}</h3><p><b>${esc(what)}</b><br>No payment now. We reply with questions and a written quote.</p>
+    <form id="order"><label>Your name<input name="Name" required autocomplete="name"></label>
+      <label>Email<input name="Email" type="email" required autocomplete="email"></label>
+      <label>Business, website or Instagram<input name="Business" required></label>
+      <label>What do you need?<textarea name="Details" rows="4" required></textarea></label>
+      <div class="ctas"><button class="btn btn-red">Send by email</button></div></form>`;
+  $('order').onsubmit = e => {
+    e.preventDefault();
+    const body = 'Order: ' + what + '\n' + [...new FormData(e.target)].map(([k, v]) => k + ': ' + v).join('\n');
+    location.href = mail('Order: ' + s.title + ' (' + p.name + ')', body);
+    // no server: if no email app opens, the visitor copies the message
+    let box = $('copy');
+    if (!box){ e.target.insertAdjacentHTML('beforeend', '<div class="demo" id="copy"></div>'); box = $('copy'); }
+    box.innerHTML = `<b>Press Send in your email app.</b> No app opened? Email <b>${esc(ct.email)}</b> with this:<label>Your message<textarea rows="5" readonly></textarea></label>`;
+    box.querySelector('textarea').value = body;
+  };
+}
+function fromHash(){
+  const s = list.find(x => location.hash === '#s=' + x.id);
+  if (s) openService(s, 0); else if (dlg.open) dlg.close();
+}
+dlg.onclick = e => { if (e.target.closest('.x')) dlg.close(); };
+dlg.onclose = () => { dlg.innerHTML = ''; if (location.hash.startsWith('#s=')) history.replaceState(null, '', location.pathname + location.search); };
+addEventListener('hashchange', fromHash);
+fromHash();
+
+// profile
+if (SW.profile){
+  const me = D.profile;
+  $('about').hidden = $('nav-about').hidden = false;
+  $('about-box').innerHTML = (me.photo ? `<img class="avatar" src="${esc(me.photo)}" alt="${esc(me.name)}">` : `<div class="avatar">${esc(me.name[0])}</div>`) +
+    `<div style="flex:1;min-width:240px"><h2>${esc(me.name)}</h2><p><b>${esc(me.role)}</b></p><p>${esc(me.about)}</p><p>${me.facts.map(esc).join(' · ')}</p></div>`;
+}
 
 // work
 $('work-grid').innerHTML = D.work.map((w, i) => {
   const f = 'f' + (w.format || '9x16'), tag = w.tag ? `<span class="tag">${esc(w.tag)}</span>` : '', meta = `<span class="meta">${esc(w.title)}</span>`;
   if (w.type === 'youtube') return `<div class="tile ${f} reveal" data-yt="${esc(w.id)}"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(w.id)}/hqdefault.jpg" alt="">${tag}<span class="play"><b>▶</b></span>${meta}</div>`;
-  if (w.type === 'video') return `<div class="tile ${f} reveal"><video src="${esc(w.src)}" muted loop playsinline preload="metadata"></video>${tag}${meta}</div>`;
+  if (w.type === 'video') return `<div class="tile ${f} reveal"><video src="${esc(w.src)}" muted loop playsinline preload="metadata"></video><button type="button" class="snd" aria-pressed="false">🔇 Sound off</button>${tag}${meta}</div>`;
   const inner = w.image ? `<img loading="lazy" src="${esc(w.image)}" alt="">` : `<span class="ph">${esc(w.title.split('·')[0])}</span>`;
   return `<a class="tile ${f} reveal ${w.image ? '' : 'placeholder'}" href="${esc(w.url)}" target="_blank" rel="noopener">${inner}${tag}<span class="play"><b>▶</b></span>${meta}</a>`;
 }).join('');
@@ -308,25 +418,21 @@ document.querySelectorAll('[data-yt]').forEach(t => t.onclick = () => {
 const vio = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(()=>{}) : e.target.pause()), {threshold: .4});
 document.querySelectorAll('#work-grid video').forEach(v => vio.observe(v));
 
-// pricing + currency
-const curs = Object.keys(D.currencies);
-const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-let cur = tz === 'Europe/London' && curs.includes('GBP') ? 'GBP' : tz.startsWith('Europe/') && curs.includes('EUR') ? 'EUR' : curs[0];
-function renderPrices(){
-  $('cur').innerHTML = curs.map(c => `<button class="${c === cur ? 'on' : ''}" data-c="${c}">${D.currencies[c]} ${c}</button>`).join('');
-  $('cur').querySelectorAll('button').forEach(b => b.onclick = () => { cur = b.dataset.c; renderPrices(); });
-  $('price-grid').innerHTML = D.packages.map(p => `
-    <div class="card price-card ${p.popular ? 'pop' : ''}">
-      <h3>${esc(p.name)}</h3>
-      <div class="price">${D.currencies[cur]}${Number(p.price[cur]).toLocaleString('en')}</div>
-      <div class="per">${esc(p.per || '')}</div>
-      <ul>${p.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
-      <a class="btn ${p.popular ? 'btn-red' : 'btn-ghost'}" href="${mail('Order: ' + p.name)}">Choose ${esc(p.name)}</a>
-    </div>`).join('');
+// sound on/off: browsers only autoplay muted, so sound starts when the visitor asks
+function setSound(video, on){
+  video.muted = !on;
+  const b = video.parentElement.querySelector('.snd');
+  if (b){ b.textContent = on ? '🔊 Sound on' : '🔇 Sound off'; b.setAttribute('aria-pressed', on); }
 }
-renderPrices();
-$('addons').textContent = D.addons || '';
-$('terms').textContent = D.terms || '';
+const muteAll = () => document.querySelectorAll('video').forEach(v => setSound(v, false));
+document.addEventListener('click', e => {
+  const b = e.target.closest('.snd'); if (!b) return;
+  const v = b.parentElement.querySelector('video'), on = v.muted;
+  muteAll(); setSound(v, on);
+  if (on){ v.currentTime = 0; v.play().catch(()=>{}); }
+});
+const off = new IntersectionObserver(es => es.forEach(e => e.isIntersecting || setSound(e.target, false)));
+document.querySelectorAll('.phone video, #work-grid video').forEach(v => off.observe(v));
 
 // steps, reviews, faq
 $('steps').innerHTML = D.steps.map(s => `<div class="step reveal"><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`).join('');
@@ -346,7 +452,6 @@ $('reply').textContent = ct.replyTime || '';
 
 // footer
 $('f-loc').textContent = D.footer.location;
-$('f-privacy').textContent = D.footer.privacy;
 $('f-links').innerHTML = [ct.instagram && `<a href="https://instagram.com/${esc(ct.instagram)}" target="_blank" rel="noopener">Instagram</a>`,
   ct.youtube && `<a href="https://youtube.com/@${esc(ct.youtube)}" target="_blank" rel="noopener">YouTube</a>`,
   `<a href="mailto:${esc(ct.email)}">Email</a>`].filter(Boolean).join('');
